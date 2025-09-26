@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HRIDE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">HRIDE</div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="ride.html">Find Ride</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="hero-section">
+            <h1>Welcome to HRIDE</h1>
+            <p>Choose your rides anywhere, anytime, efficiently</p>
+            <div class="hero-btns">
+                <a href="login.html">
+                    <button class="btn btn-primary">Login</button>
+                </a>
+                <a href="signup.html">
+                    <button class="btn btn-secondary">Sign Up</button>
+                </a>
+                <a href="ride.html">
+                    <button class="btn btn-secondary">Find Ride</button>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="section-title">
+            <h2>About HRIDE</h2>
+        </div>
+        <div class="about-content">
+            <p>HRIDE is a platform that connects riders with drivers for efficient and convenient transportation solutions.</p>
+            <p>Our mission is to provide fun-provoking rides, ranging from horse-rides, elephant-rides, and even palki rides for events and festibles.</p>
+            <p>We will connect you to a reliable driver and make sure you have an amazing time with your ride.</p>
+            <p>Join us in revolutionizing the way people experience rides!</p>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="section-title">
+            <h2>Our Services</h2>
+        </div>
+        <div class="services-content">
+            <a href="ride.html" style="text-decoration: none; color: inherit;">
+                <div class="service-card">
+                    <i class="fas fa-horse"></i>
+                    <h3>Horse Rides</h3>
+                    <p>Experience traditional horseback riding with expert guides.</p>
+                </div>
+            </a>
+            <a href="ride.html" style="text-decoration: none; color: inherit;">
+                <div class="service-card">
+                    <i class="fa-solid fa-republican"></i>
+                    <h3>Elephant Rides</h3>
+                    <p>Majestic elephant rides for a unique perspective on your surroundings.</p>
+                </div>
+            </a>
+            <a href="ride.html" style="text-decoration: none; color: inherit;">
+                <div class="service-card">
+                    <i class="fas fa-chair"></i>
+                    <h3>Palki Rides</h3>
+                    <p>Traditional palanquin rides for special occasions and events.</p>
+                </div>
+            </a>
+            <a href="ride.html" style="text-decoration: none; color: inherit;">
+                <div class="service-card">
+                    <i class="fa-solid fa-cow"></i>
+                    <h3>Camel Rides</h3>
+                    <p>Enjoy scenic camel rides for the feeling of a king in the desert.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="section-title">
+            <h2>Get In Touch</h2>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Let's Connect</h3>
+                
+                <div class="contact-detail">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>Email</h4>
+                        <p>hrider@gmail.com</p>
+                    </div>
+                </div>
+                
+                <div class="contact-detail">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>Phone</h4>
+                        <p>+880 1234567890</p>
+                    </div>
+                </div>
+                
+                <div class="contact-detail">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>Location</h4>
+                        <p>Dhaka-1216, Dhaka, Bangladesh</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <form id="contactForm" method="POST" action="https://formspree.io/f/xjkeoenn">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" class="form-control" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>HRIDE</h3>
+                <p>Revolutionizing the way people experience rides with traditional and unique transportation solutions.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="ride.html">Find Ride</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="copyright">© 2025 HRIDER. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

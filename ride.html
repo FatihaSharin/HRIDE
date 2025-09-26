@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HRIDE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">HRIDE</div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="ride.html">Find Ride</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="ride-search" style="padding: 5rem 5px 5rem 5px;">
+        <div class="background-container">
+            <div class="image-gallery">
+                <img src="https://www.unicorntrails.com/files/galleries/ride97_10700" alt="Horse Ride">
+                <img src="https://www.masonadventures.com/wp-content/uploads/2017/10/MAB_WebEleKids_01.jpg" alt="Elephant Ride">
+                <img src="https://www.venue360.in/img/palki1.jpg" alt="Palki Ride">
+                <img src="https://eventorganizers.in/wp-content/uploads/2022/08/horse-ride-in-hyderabad.webp" alt="Horse Ride">
+                <img src="https://heliteuk.co.uk/wp-content/uploads/2022/04/AIRJUMP_Lifestyle-2.jpg" alt="Horse Ride">
+                <img src="https://www.marrakechairporttransfer.com/wp-content/uploads/Marrakech-Camel-ride-1.webp" alt="Camel Ride">
+                <img src="https://thumbs.dreamstime.com/b/antique-golden-palanquin-kept-fort-different-angle-shot-taken-daulat-khana-treasury-mehrangarh-jodhpur-261302573.jpg" alt="Palki Ride">
+                <img src="https://cdn.pixabay.com/photo/2020/01/22/17/21/camel-4785794_1280.jpg" alt="Camel Ride">
+                <img src="https://cdn.buttercms.com/4PpuPTIeQIm9OxgISOUn" alt="Elephant Ride">
+            </div>
+            <div class="ride-section"> 
+                <div class="ride-container">
+                    <h2>Find Your Ride</h2>
+                    <form id="rideSearchForm">
+                        <div class="form-group">
+                            <label for="pickupLocation">Pickup Location</label>
+                            <input type="text" id="pickupLocation" name="pickupLocation" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="dropoffLocation">Drop-off Location</label>
+                            <input type="text" id="dropoffLocation" name="dropoffLocation" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="rideType">Ride Type</label>
+                            <select id="rideType" name="rideType" class="form-control" required>
+                                <option value="">Select Ride Type</option>
+                                <option value="horse">Horse Ride</option>
+                                <option value="elephant">Elephant Ride</option>
+                                <option value="palki">Palki Ride</option>
+                                <option value="camel">Camel Ride</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="submit-btn">Search Rides</button>
+                    </form>
+                    <div id="rideResults" class="ride-results">
+                    </div>
+                </div> 
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>HRIDE</h3>
+                <p>Revolutionizing the way people experience rides with traditional and unique transportation solutions.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="ride.html">Find Ride</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="copyright">© 2025 HRIDER. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
